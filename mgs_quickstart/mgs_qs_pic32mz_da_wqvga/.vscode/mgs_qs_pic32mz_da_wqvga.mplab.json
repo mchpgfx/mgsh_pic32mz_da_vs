@@ -1,0 +1,89 @@
+{
+    "version": "1.9",
+    "configurations": [
+        {
+            "name": "default",
+            "id": "",
+            "device": "PIC32MZ2064DAR176",
+            "imagePath": "./out/mgs_qs_pic32mz_da_wqvga/default.elf",
+            "toolProperties": "default-tool-base",
+            "tool": "Curiosity/Starter Kits (PKOB4)",
+            "packs": [
+                {
+                    "name": "PIC32MZ-DA_DFP",
+                    "vendor": "Microchip",
+                    "version": "1.7.245"
+                }
+            ],
+            "fileSet": "default",
+            "toolchain": "default-XC32",
+            "userVariables": "default-uservariables"
+        }
+    ],
+    "propertyGroups": [
+        {
+            "name": "default-uservariables",
+            "type": "uservariables",
+            "properties": {}
+        },
+        {
+            "name": "default-XC32",
+            "type": "toolchain",
+            "provider": "microchip.toolchains:xc32@5.00",
+            "properties": {
+                "compiler.isolate-each-function": true,
+                "compiler.optimization-level": "-O1",
+                "compiler.place-data-into-section": true,
+                "linker.heap-size": "0",
+                "linker.remove-unused-sections": true,
+                "compiler++.isolate-each-function": true,
+                "compiler++.optimization-level": "-O1",
+                "compiler++.extra-include-directories": [
+                    "curiosity_wqvga/mcc",
+                    "curiosity_wqvga/src",
+                    "curiosity_wqvga/src/config/default"
+                ],
+                "compiler++.generate-micro-compressed-code": "false",
+                "compiler.extra-include-directories": [
+                    "curiosity_wqvga/mcc",
+                    "curiosity_wqvga/src",
+                    "curiosity_wqvga/src/config/default"
+                ],
+                "compiler.generate-micro-compressed-code": "false",
+                "linker.no-device-startup-code": "true"
+            }
+        },
+        {
+            "name": "default-tool-base",
+            "type": "tool",
+            "properties": {}
+        }
+    ],
+    "fileSets": [
+        {
+            "name": "default",
+            "files": [
+                {
+                    "include": "**/*",
+                    "exclude": "**/(_build|out|cmake|.vscode)/**/*"
+                },
+                "curiosity_wqvga/src/config/default/device.h",
+                "curiosity_wqvga/src/config/default/toolchain_specifics.h",
+                "curiosity_wqvga/src/main.c",
+                "curiosity_wqvga/src/config/default/definitions.h",
+                "curiosity_wqvga/src/config/default/initialization.c",
+                "curiosity_wqvga/src/config/default/interrupts.c",
+                "curiosity_wqvga/src/config/default/interrupts.h",
+                "curiosity_wqvga/src/config/default/exceptions.c",
+                "curiosity_wqvga/src/config/default/p32MZ2064DAR176.ld",
+                "curiosity_wqvga/src/config/default/stdio/xc32_monitor.c",
+                "curiosity_wqvga/src/config/default/peripheral/clk/plib_clk.h",
+                "curiosity_wqvga/src/config/default/peripheral/clk/plib_clk.c",
+                "curiosity_wqvga/src/config/default/peripheral/gpio/plib_gpio.h",
+                "curiosity_wqvga/src/config/default/peripheral/gpio/plib_gpio.c",
+                "curiosity_wqvga/src/config/default/peripheral/evic/plib_evic.c",
+                "curiosity_wqvga/src/config/default/peripheral/evic/plib_evic.h"
+            ]
+        }
+    ]
+}

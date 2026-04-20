@@ -1,0 +1,28 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch mgs_qs_pic32mz_da_wqvga: default",
+            "type": "mplab-core-da",
+            "request": "launch",
+            "project": "mgs_qs_pic32mz_da_wqvga",
+            "configuration": "default",
+            "stopOnEntry": true,
+            "preLaunchTask": "mgs_qs_pic32mz_da_wqvga: default - Build",
+            "program": "${workspaceFolder}/out/mgs_qs_pic32mz_da_wqvga/default.elf"
+        },
+        {
+            "name": "Program mgs_qs_pic32mz_da_wqvga: default - Production",
+            "type": "mplab-core-da",
+            "request": "launch",
+            "project": "mgs_qs_pic32mz_da_wqvga",
+            "configuration": "default",
+            "noDebug": true,
+            "preLaunchTask": "mgs_qs_pic32mz_da_wqvga: default - Build (Production)",
+            "program": "${workspaceFolder}/out/mgs_qs_pic32mz_da_wqvga/production/default-production.hex"
+        }
+    ]
+}
